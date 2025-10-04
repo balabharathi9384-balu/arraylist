@@ -1,0 +1,60 @@
+﻿<Window x:Class="Arraylist.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Arraylist"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"></ColumnDefinition>
+            <ColumnDefinition Width="Auto"></ColumnDefinition>
+            <ColumnDefinition Width="Auto"></ColumnDefinition>
+            <ColumnDefinition Width="Auto"></ColumnDefinition>
+            <ColumnDefinition Width="Auto"></ColumnDefinition>
+            <ColumnDefinition Width="Auto"></ColumnDefinition>
+            <ColumnDefinition Width="Auto"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+
+        </Grid.RowDefinitions>
+
+        <GroupBox Header="Collections" Foreground="BlueViolet">
+            <StackPanel>
+                <ComboBox x:Name="cmbarray"></ComboBox>
+                <Button x:Name="btnarraylist" Click="btnarraylist_Click" Content="Arraylist"  Grid.Column="3" Grid.Row="2"></Button>
+                <Button x:Name="btnhashtable" Click="btnhashtable_Click" Content="Hashtable" Grid.Column="3" Grid.Row="3"></Button>
+                <Button x:Name="btnStack" Click="btnStack_Click"  Content="Stack"  Grid.Column="3" Grid.Row="4"></Button>
+                <Button x:Name="btnQueue" Click="btnQueue_Click"  Content="Queue" Grid.Column="3" Grid.Row="5"></Button>
+                <Button x:Name="btnsort" Click="btnsort_Click"  Content="Sort" Grid.Column="3" Grid.Row="6"></Button>
+                <Button x:Name="btnbitarray" Click="btnbitarray_Click"  Content="Bitarray" Grid.Column="3" Grid.Row="7"></Button>
+
+            </StackPanel>
+           
+        </GroupBox>
+        <GroupBox Header="Specialized" Foreground="Red" Grid.Row="8" Grid.Column="0">
+            <StackPanel>
+                <Button x:Name="btnnamevalue" Click="btnnamevalue_Click" Content="NameValueCollection" Grid.Column="3" Grid.Row="9"></Button>
+                <Button x:Name="btnstringcollection" Click="btnstringcollection_Click" Content="StringCollection" Grid.Column="3" Grid.Row="10"></Button>
+                <Button x:Name="btnstringdictionary" Click="btnstringdictionary_Click" Content="StringDictionary" Grid.Column="3" Grid.Row="11"></Button>
+                <Button x:Name="btnhybrid" Click="btnhybrid_Click" Content="HybridDictionary" Grid.Column="3" Grid.Row="12"></Button>
+                <Button x:Name="btnlist" Click="btnlist_Click" Content="ListDictionary" Grid.Column="3" Grid.Row="13"></Button>
+            </StackPanel>
+        </GroupBox>
+
+    </Grid>
+</Window>
